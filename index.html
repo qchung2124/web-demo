@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DemoSocial — Trang Mô Phỏng Kiểm Thử Đồ Án (PTIT)</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #f4f6fb;
+      color: #1e293b;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    .sandbox-banner {
+      background: #1b3a5c;
+      color: #ffffff;
+      text-align: center;
+      padding: 10px 16px;
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.3px;
+      border-bottom: 3px solid #c00000;
+    }
+    .sandbox-banner span {
+      color: #fde047;
+    }
+    .main-wrap {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 36px 16px;
+    }
+    .card {
+      width: 100%;
+      max-width: 400px;
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 14px;
+      padding: 34px 30px 28px;
+      box-shadow: 0 12px 30px rgba(15, 36, 61, 0.08);
+    }
+    .brand {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    .brand-icon {
+      width: 54px;
+      height: 54px;
+      border-radius: 14px;
+      margin: 0 auto 12px;
+      background: linear-gradient(135deg, #2563eb, #0f766e);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #ffffff;
+      font-size: 26px;
+      font-weight: 800;
+    }
+    .brand h1 {
+      font-size: 24px;
+      font-weight: 800;
+      color: #0f243d;
+      letter-spacing: -0.4px;
+    }
+    .brand p {
+      font-size: 13px;
+      color: #64748b;
+      margin-top: 4px;
+    }
+    .alert-box {
+      background: #fef2f2;
+      border: 1px solid #fecaca;
+      border-left: 4px solid #dc2626;
+      border-radius: 8px;
+      padding: 11px 13px;
+      font-size: 12.5px;
+      color: #991b1b;
+      line-height: 1.45;
+      margin-bottom: 18px;
+    }
+    .field {
+      margin-bottom: 12px;
+    }
+    .field label {
+      display: block;
+      font-size: 12px;
+      font-weight: 600;
+      color: #475569;
+      margin-bottom: 5px;
+    }
+    .field input {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      background: #f8fafc;
+      color: #94a3b8;
+      font-size: 13.5px;
+      cursor: not-allowed;
+    }
+    .btn-disabled {
+      width: 100%;
+      margin-top: 8px;
+      padding: 11px;
+      border: none;
+      border-radius: 8px;
+      background: #94a3b8;
+      color: #ffffff;
+      font-size: 14px;
+      font-weight: 700;
+      cursor: not-allowed;
+    }
+    .disclaimer {
+      margin-top: 18px;
+      padding-top: 14px;
+      border-top: 1px dashed #cbd5e1;
+      font-size: 11.5px;
+      color: #64748b;
+      text-align: center;
+      line-height: 1.5;
+    }
+    .tag {
+      display: inline-block;
+      margin-top: 8px;
+      background: #eff6ff;
+      color: #1d4ed8;
+      border: 1px solid #bfdbfe;
+      border-radius: 999px;
+      padding: 3px 10px;
+      font-size: 11px;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+  <div class="sandbox-banner">
+    <span>[SANDBOX DEMO]</span> TRANG MÔ PHỎNG KIỂM THỬ ĐỒ ÁN PHÁT HIỆN PHISHING (PTIT) — KHÔNG THU THẬP DỮ LIỆU
+  </div>
+
+  <main class="main-wrap">
+    <section class="card" aria-label="Giao diện mô phỏng kiểm thử">
+      <div class="brand">
+        <div class="brand-icon">DS</div>
+        <h1>DemoSocial</h1>
+        <p>Cổng xác thực tài khoản mô phỏng (Sandbox UI)</p>
+      </div>
+
+      <div class="alert-box">
+        <strong>Thông báo mô phỏng:</strong> Giao diện tĩnh dùng để kiểm thử thu thập bằng chứng trực quan (Playwright Crawler) và phát hiện Zero-day URL.
+      </div>
+
+      <div class="field">
+        <label for="demo-user">Tài khoản (bị vô hiệu hóa)</label>
+        <input id="demo-user" type="text" placeholder="Không thể nhập liệu (Demo UI)" disabled readonly />
+      </div>
+
+      <div class="field">
+        <label for="demo-pass">Mã xác thực (bị vô hiệu hóa)</label>
+        <input id="demo-pass" type="password" placeholder="Không thể nhập liệu (Demo UI)" disabled readonly />
+      </div>
+
+      <button class="btn-disabled" type="button" disabled>
+        Đã khóa tương tác — Chỉ dùng Demo UI
+      </button>
+
+      <div class="disclaimer">
+        Trang không chứa thẻ form, không gửi dữ liệu và không thuộc bất kỳ dịch vụ thật nào.<br />
+        <span class="tag">Đồ án Tốt nghiệp · Hoàng Quốc Chung &amp; Bùi Văn Nam</span>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
